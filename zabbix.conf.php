@@ -6,7 +6,7 @@ $DB['SERVER']			= 'localhost';
 $DB['PORT']			= '0';
 $DB['DATABASE']			= 'zabbix';
 $DB['USER']			= 'zabbix';
-$DB['PASSWORD']			= 'SPOS_OSY_2025';
+$DB['PASSWORD']			= 'SmEjDiL_OSY_2026';
 
 // Schema name. Used for PostgreSQL.
 $DB['SCHEMA']			= '';

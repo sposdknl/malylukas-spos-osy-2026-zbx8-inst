@@ -7,7 +7,8 @@ sudo dnf config-manager --setopt=epel.excludepkgs="zabbix*" --save
 sudo diff -u /etc/yum.repos.d/epel.repo /etc/yum.repos.d/epel.repo-orig
 
 # Install RPM meta package
-sudo rpm -Uvh https://repo.zabbix.com/zabbix/8.0/release/centos/10/noarch/zabbix-release-latest-8.0.el10.noarch.rpm
+#sudo rpm -Uvh https://repo.zabbix.com/zabbix/8.0/release/centos/10/noarch/zabbix-release-latest-8.0.el10.noarch.rpm
+sudo rpm -Uvh https://repo.zabbix.com/zabbix/8.0/release/centos/9/noarch/zabbix-release-latest-8.0.el9.noarch.rpm
 sudo dnf clean all 
 #sudo dnf -y update
 

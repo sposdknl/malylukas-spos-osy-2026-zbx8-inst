@@ -46,10 +46,6 @@ sudo systemctl enable zabbix-server zabbix-agent2 httpd php-fpm
 # Konfigure Zabbix frontend
 sudo cp -v /vagrant/zabbix.conf.php /etc/zabbix/web/
 sudo chmod 400 /etc/zabbix/web/zabbix.conf.php
-sudo chown www-data:www-data /etc/zabbix/web/zabbix.conf.php
-
-    centos: cp: cannot create regular file '/etc/zabbix/web/': No such file or directory
-    centos: chmod: cannot access '/etc/zabbix/web/zabbix.conf.php': No such file or directory
-    centos: chown: invalid user: ‘www-data:www-data’
+sudo chown apache:apache /etc/zabbix/web/zabbix.conf.php
 
 # EOF
